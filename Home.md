@@ -10,7 +10,13 @@ From above
 
 ### subkey
 
-A subkey of an existing key
+A subkey of an existing key.
+
+It should be that the subkey gains at least some or all of the reputation of the parent.
+
+Capabilities may come into play.
+
+Also NIP-26 delegation
 
 Proposal:
 
